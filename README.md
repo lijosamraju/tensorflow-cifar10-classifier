@@ -49,7 +49,7 @@ After training for 10 epochs, the model achieved the following performance on th
 *   **Final Test Loss:** [Your Loss, e.g., 0.8981]
 *   **Final Test Accuracy:** **~70%**
 
-The following graph shows the model's accuracy improvement over the 10 epochs of training:
+The following shows the model's accuracy improvement over the 10 epochs of training:
 
 313/313 - 2s - 6ms/step - accuracy: 0.7206 - loss: 0.8413
 
@@ -61,4 +61,5 @@ Final Test Accuracy: 0.7206000089645386
 
 1. Clone the repository.
 2. Ensure you have the required libraries installed (`pip install tensorflow numpy matplotlib`).
+
 3. Open the `.ipynb` file in Jupyter Notebook and run the cells.
